@@ -1,0 +1,20 @@
+# .NET
+bin/
+obj/
+artifacts/
+*.user
+.vs/
+
+# Python
+__pycache__/
+*.pyc
+
+# Editors and OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# Local settings and secrets
+.env
+*.local.json
