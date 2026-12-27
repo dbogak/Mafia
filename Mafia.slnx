@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Mafia.Core/Mafia.Core.csproj" />
+    <Project Path="src/Mafia.Launcher/Mafia.Launcher.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Mafia.Tests/Mafia.Tests.csproj" />
+  </Folder>
+</Solution>
