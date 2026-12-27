@@ -1,0 +1,48 @@
+Generate one square image, aspect ratio 1:1, at the highest resolution available: a sheet of 25 game avatars in a strict 5 x 5 grid.
+
+LAYOUT
+- 5 columns and 5 rows of identical square tiles, perfectly aligned.
+- Thin, straight, pure white gaps of equal width between the tiles and around the outer edge.
+- One character per tile, head and shoulders, centered, facing the viewer, with the head filling about 70% of the tile height.
+- Every character stays completely inside its own tile: hats, ears, antennas and leaves do not touch or cross the tile edge.
+- Each tile has a plain, softly graded single-color background. Neighboring tiles use different colors.
+- No text, letters, numbers, labels, logos, watermarks or frames.
+
+STYLE, the same for all 25
+- High-quality 3D character render in the look of a modern family animated feature film.
+- Slightly caricatured: big expressive eyes, exaggerated noses, chins, eyebrows and hairstyles, clear readable silhouettes.
+- Soft rounded shapes, detailed skin, fur, metal and leaf materials, warm key light from the upper left, gentle rim light.
+- Rich, saturated colors with a light 1930s noir-town flavor in the clothes.
+- All characters are original and adult, each with a clearly different face, age, body type and mood. No weapons.
+
+CHARACTERS, left to right
+Row 1:
+1. Stout man with a huge curled mustache and a brown bowler hat, smug smile
+2. Elegant woman with a black bob haircut, red lipstick and a pearl necklace, one eyebrow raised
+3. Retro copper robot with round lamp eyes and a small fedora, curious look
+4. Red fox in a pinstripe suit and tie, sly half-smile
+5. Skinny elderly man with a very long nose, round glasses and a bow tie, suspicious squint
+Row 2:
+6. Grumpy cactus in a terracotta pot, with thick eyebrows and a pink flower on top
+7. Cheerful plump woman with big ginger curls and freckles, laughing
+8. Broad-shouldered bald man with a tiny head, massive jaw and a turtleneck, gentle shy smile
+9. Elderly lady with a tall lilac hairdo, cat-eye glasses and a fur collar, haughty look
+10. Bulldog in a flat cap and suspenders, tired eyes
+Row 3:
+11. Young Black man with a high-top haircut, a mustard jacket and a confident grin
+12. Slim white robot with a glossy black face screen showing two blue smiling eyes, headphones
+13. South Asian woman with a long thick braid, golden earrings and an emerald dress, mysterious smile
+14. Owl in a waistcoat with a monocle, astonished wide eyes
+15. Red-bearded giant of a man in a knitted sweater, booming laugh
+Row 4:
+16. Young East Asian woman with short pink hair, a leather jacket and bubble gum, bored look
+17. Venus flytrap plant with a toothy grin, small eyes on stalks and a silk scarf
+18. Latino man with slicked-back hair, thin mustache and a white suit, charming wink
+19. Boxy rusty robot with mismatched eyes, a crooked antenna and a patched scarf, worried look
+20. Tall thin woman with a long neck, a wide-brimmed hat and green gloves, cold stare
+Row 5:
+21. Fluffy grey cat with a bow tie, half-closed eyes, supremely arrogant
+22. Muscular Black woman with short natural hair, big hoop earrings and a denim shirt, warm smile
+23. Sunflower character with a round face, rosy cheeks and a tiny straw hat, overly innocent smile
+24. Round old man with bushy white eyebrows and sideburns, a chef's scarf, nervous sweaty smile
+25. Round-bodied brass robot lady with eyelashes, a gramophone-horn hat and red painted lips, flirty look

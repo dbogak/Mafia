@@ -1,0 +1,51 @@
+Generate one square image, aspect ratio 1:1, at the highest resolution available: a sheet of 25 game avatars in a strict 5 x 5 grid.
+
+LAYOUT
+- 5 columns and 5 rows of identical square tiles, perfectly aligned.
+- Thin, straight, pure white gaps of equal width between the tiles and around the outer edge.
+- One character per tile, head and shoulders, centered, facing the viewer, with the head filling about 70% of the tile height.
+- Every character stays completely inside its own tile: hats, ears, antennas and leaves do not touch or cross the tile edge.
+- Each tile has a plain, softly graded single-color background. Neighboring tiles use different colors.
+- No text, letters, numbers, labels, logos, watermarks or frames.
+
+STYLE, the same for all 25
+- High-quality 3D character render in the look of a modern family animated feature film.
+- Slightly caricatured: big expressive eyes, exaggerated noses, chins, eyebrows and hairstyles, clear readable silhouettes.
+- Soft rounded shapes, detailed skin, fur, metal and leaf materials, warm key light from the upper left, gentle rim light.
+- Rich, saturated colors with a light 1930s noir-town flavor in the clothes.
+- All characters are original and adult, each with a clearly different face, age, body type and mood. No weapons.
+- IMPORTANT: this is a true 3D computer-generated render of sculpted 3D models, like a frame from a 3D animated film: volumetric light, soft shadows, ambient occlusion, subsurface scattering in the skin, glossy 3D eyes with reflections, individually groomed hair and fur, shallow depth of field.
+- Absolutely NOT a 2D drawing: no outlines, no ink lines, no hatching, no painted or comic look, no paper texture.
+- Faces are invented and do not resemble any real person or existing film character.
+
+CHARACTERS, left to right
+Row 1:
+1. Retired boxer with a flattened nose, swollen ears, a buzz cut and a white towel round his neck, gentle smile
+2. Woman with dark hair with one silver streak, an embroidered black eyepatch and ruby earrings, dangerous smile
+3. Ancient tortoise with a wrinkled neck, half-moon glasses and a green bow tie, very slow thoughtful look
+4. Slender robot with a big glowing glass light bulb for a head and a filament smile, inspired look
+5. Broad Polynesian man with curly hair in a topknot, a shell necklace and a blue leaf-pattern shirt, big laugh
+Row 2:
+6. Glossy purple eggplant character with a green leafy collar and a pencil mustache, snobbish look
+7. Woman with vitiligo, brown curly shoulder-length hair and a coral sweater, radiant smile
+8. Thin man with a neat brown man bun, a long square beard and round wire glasses, smug look
+9. Pink pig lady with a lace hat and a big pearl necklace, flattered smile
+10. Robot with a vintage black folding camera for a head, a big lens as one eye and a flash bulb on top, nosy look
+Row 3:
+11. Central Asian woman with two long dark braids, an embroidered round cap and a red vest, proud smile
+12. Elderly East Asian man with very long white eyebrows, a thin beard and a mustard cardigan, twinkling eyes
+13. Corn cob character with green husks like an open coat and silky blond hair, big popcorn-white grin
+14. Old aristocratic woman with a tall white powdered hairdo, a tiny tiara and a large nose, extremely bored
+15. Orange octopus with a blue sailor collar, tentacles curled near the chin, tricky smile
+Row 4:
+16. Painter with wavy shoulder-length dark hair, paint smears on his cheek and a blue smock, dreamy look
+17. Old green enamel robot with a broom-bristle mustache, chipped paint and round spectacles, kind grandfatherly look
+18. Athletic woman with a blonde buzz cut, a silver whistle and a maroon sweatshirt, determined look
+19. Short pompous man with a comb-over, a double chin and a pink checked golf vest, indignant look
+20. Aloe plant character in a white pot with thick green leaves as hair and a towel headband, relaxed bliss
+Row 5:
+21. Woman with huge teased 1980s auburn hair, neon eyeshadow and a jacket with big shoulder pads, thrilled look
+22. Cream llama with a fluffy fringe over its eyes and a colorful woven poncho, sarcastic look
+23. Young Black man with short dreadlocks, round yellow-tinted glasses and a lilac hoodie, playful wink
+24. Small bronze steampunk robot with a glass belly and visible gears in the forehead, bow of copper wire, giddy smile
+25. Thin woman with enormous eyes, a messy mouse-brown bun with pencils stuck in it and an oversized cardigan, anxious smile

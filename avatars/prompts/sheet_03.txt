@@ -1,0 +1,51 @@
+Generate one square image, aspect ratio 1:1, at the highest resolution available: a sheet of 25 game avatars in a strict 5 x 5 grid.
+
+LAYOUT
+- 5 columns and 5 rows of identical square tiles, perfectly aligned.
+- Thin, straight, pure white gaps of equal width between the tiles and around the outer edge.
+- One character per tile, head and shoulders, centered, facing the viewer, with the head filling about 70% of the tile height.
+- Every character stays completely inside its own tile: hats, ears, antennas and leaves do not touch or cross the tile edge.
+- Each tile has a plain, softly graded single-color background. Neighboring tiles use different colors.
+- No text, letters, numbers, labels, logos, watermarks or frames.
+
+STYLE, the same for all 25
+- High-quality 3D character render in the look of a modern family animated feature film.
+- Slightly caricatured: big expressive eyes, exaggerated noses, chins, eyebrows and hairstyles, clear readable silhouettes.
+- Soft rounded shapes, detailed skin, fur, metal and leaf materials, warm key light from the upper left, gentle rim light.
+- Rich, saturated colors with a light 1930s noir-town flavor in the clothes.
+- All characters are original and adult, each with a clearly different face, age, body type and mood. No weapons.
+- IMPORTANT: this is a true 3D computer-generated render of sculpted 3D models, like a frame from a 3D animated film: volumetric light, soft shadows, ambient occlusion, subsurface scattering in the skin, glossy 3D eyes with reflections, individually groomed hair and fur, shallow depth of field.
+- Absolutely NOT a 2D drawing: no outlines, no ink lines, no hatching, no painted or comic look, no paper texture.
+- Faces are invented and do not resemble any real person or existing film character.
+
+CHARACTERS, left to right
+Row 1:
+1. Stage magician with a black top hat, a pointed goatee and a purple cape, theatrical raised eyebrow
+2. Large woman with a towering black updo, a magenta feather boa and big diamonds, singing with her mouth wide open
+3. Scarlet macaw parrot in a small navy jacket, talking with an open beak, crazy eyes
+4. Robot made from a polished brass samovar, with a tap for a nose and a little teapot on top, rosy cheeks
+5. East Asian middle-aged man with neat side-parted hair, square glasses and a grey vest, calm polite smile
+Row 2:
+6. Pineapple character with a spiky green hairdo and orange sunglasses, self-satisfied smirk
+7. Young adult red-haired woman with two braids, a gap between her teeth and a green beret, mischievous grin
+8. Huge man with a black mohawk, a broken nose and a pink bow tie, tender shy look
+9. Grey wolf in a black coat with a raised collar, cold yellow eyes, thin smile
+10. Robot with an antique copper diving helmet for a head, round glass porthole and two small white eyes inside
+Row 3:
+11. Latina woman with long wavy chestnut hair, a red flower behind her ear and an orange ruffled dress, passionate smile
+12. Middle Eastern young man with curly dark hair, thick eyebrows, a short beard and an olive corduroy jacket, laughing
+13. Fly agaric mushroom character with a red white-spotted cap pulled low like a hat, sly narrowed eyes
+14. Elderly Black woman with a turquoise patterned head wrap and big wooden beads, wise smile
+15. Green frog in a yellow raincoat, enormous mouth, blissful half-closed eyes
+Row 4:
+16. Old inventor with wild white hair standing on end and brass goggles on his forehead, wildly excited
+17. Chunky yellow industrial robot with black stripes, a flashing orange lamp on its head and a square jaw, grumpy look
+18. Woman with a sharp nose, a tight brown bun and tiny glasses on the tip of her nose, grey suit, disapproving look
+19. Narrow-faced man with a very high forehead, a tiny pointed chin beard and a black tailcoat, sour look
+20. Bonsai tree character in a blue ceramic pot with a face on the twisted trunk, serene closed eyes
+Row 5:
+21. Punk woman with a bright green mohawk, many ear piercings and a studded vest, rebellious grin
+22. White goat with curved horns, a long beard and a brown tweed jacket, chewing a straw, haughty look
+23. Tanned man with long sun-bleached hair, a woven headband and a hibiscus shirt, relaxed smile
+24. Slim mirror-chrome art-deco robot woman with a smooth streamlined head crest and violet eyes, elegant look
+25. Woman in a sage-green hijab and a camel coat, big warm brown eyes, gentle smile

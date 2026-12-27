@@ -1,0 +1,53 @@
+The attached image is only a STYLE and LAYOUT reference. Draw a completely NEW sheet with 25 NEW characters in exactly the same render style, tile size, white gaps, framing and lighting. Do not repeat or reuse any character from the attached image.
+
+Generate one square image, aspect ratio 1:1, at the highest resolution available: a sheet of 25 game avatars in a strict 5 x 5 grid.
+
+LAYOUT
+- 5 columns and 5 rows of identical square tiles, perfectly aligned.
+- Thin, straight, pure white gaps of equal width between the tiles and around the outer edge.
+- One character per tile, head and shoulders, centered, facing the viewer, with the head filling about 70% of the tile height.
+- Every character stays completely inside its own tile: hats, ears, antennas and leaves do not touch or cross the tile edge.
+- Each tile has a plain, softly graded single-color background. Neighboring tiles use different colors.
+- No text, letters, numbers, labels, logos, watermarks or frames.
+
+STYLE, the same for all 25
+- High-quality 3D character render in the look of a modern family animated feature film.
+- Slightly caricatured: big expressive eyes, exaggerated noses, chins, eyebrows and hairstyles, clear readable silhouettes.
+- Soft rounded shapes, detailed skin, fur, metal and leaf materials, warm key light from the upper left, gentle rim light.
+- Rich, saturated colors with a light 1930s noir-town flavor in the clothes.
+- All characters are original and adult, each with a clearly different face, age, body type and mood. No weapons.
+- IMPORTANT: this is a true 3D computer-generated render of sculpted 3D models, like a frame from a 3D animated film: volumetric light, soft shadows, ambient occlusion, subsurface scattering in the skin, glossy 3D eyes with reflections, individually groomed hair and fur, shallow depth of field.
+- Absolutely NOT a 2D drawing: no outlines, no ink lines, no hatching, no painted or comic look, no paper texture.
+- Faces are invented and do not resemble any real person or existing film character.
+
+CHARACTERS, left to right
+Row 1:
+1. Lanky young man with huge ears, freckles and a grey newsboy cap, goofy buck-toothed smile
+2. Woman with a short wavy silver-blonde bob, a long pointed nose, a wide sapphire velvet headband and a matching dress, dreamy look
+3. Raccoon in a striped scarf and a shabby green coat, guilty innocent smile
+4. Robot whose head is an old rounded wooden television, two glowing green eyes on the screen, rabbit-ear antennas
+5. Middle-aged Sikh man with a deep blue turban, a full black beard and a grey suit, warm dignified smile
+Row 2:
+6. Red rose character with a face in the blossom, long eyelashes, leaves on the hips, vain look
+7. Sturdy middle-aged woman with dark hair under a red polka-dot headscarf, rolled sleeves, stern look
+8. Crocodile in a cream panama hat and a turquoise shirt, wide toothy smile
+9. Weathered old sailor with a short white beard and a navy knitted beanie, one eye squinting
+10. Red and yellow tin wind-up toy robot with a big key on its back, naive surprised face
+Row 3:
+11. Young Black woman with a voluminous round afro and a yellow headband, joyful laugh
+12. Chubby young man with a messy brown mop of hair covering one eye and red cheeks, sleepy yawn
+13. Whole friendly pumpkin character, not carved, with round 3D eyes, chubby orange cheeks and a curly stem, cheeky crooked smile
+14. Tiny old grandmother with a white bun, enormous thick round glasses and a knitted shawl, sweet smile
+15. White rabbit in a red velvet vest, one ear bent, panicked expression
+Row 4:
+16. Elegant man with grey temples, a cleft chin, a burgundy velvet jacket and a neck scarf, superior look
+17. Small spherical pink robot with one large blue lens eye and tiny side fins, adorable look
+18. Middle-aged East Asian woman with a sleek high bun, jade earrings and a plum high-collared jacket, composed look
+19. Elderly Black man with a long narrow face, a big grey mustache, a mustard porkpie hat and round dark sunglasses, cool half-smile
+20. Old tree stump character with bark wrinkles, a moss beard and a little mushroom on top, wise tired eyes
+Row 5:
+21. Tanned woman pilot in a brown leather flying cap with goggles pushed up, daring grin
+22. Big brown bear in a small tight blue sweater, embarrassed kind smile
+23. Skinny man with a very tall blond pompadour and a plaid jacket, cocky grin
+24. Teal enamel robot with a transparent dome head full of glowing orange vacuum tubes, thoughtful look
+25. Young adult woman with long straight black hair, blunt bangs, dark lipstick and a white lace collar, deadpan look

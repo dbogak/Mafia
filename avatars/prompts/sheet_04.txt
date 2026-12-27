@@ -1,0 +1,51 @@
+Generate one square image, aspect ratio 1:1, at the highest resolution available: a sheet of 25 game avatars in a strict 5 x 5 grid.
+
+LAYOUT
+- 5 columns and 5 rows of identical square tiles, perfectly aligned.
+- Thin, straight, pure white gaps of equal width between the tiles and around the outer edge.
+- One character per tile, head and shoulders, centered, facing the viewer, with the head filling about 70% of the tile height.
+- Every character stays completely inside its own tile: hats, ears, antennas and leaves do not touch or cross the tile edge.
+- Each tile has a plain, softly graded single-color background. Neighboring tiles use different colors.
+- No text, letters, numbers, labels, logos, watermarks or frames.
+
+STYLE, the same for all 25
+- High-quality 3D character render in the look of a modern family animated feature film.
+- Slightly caricatured: big expressive eyes, exaggerated noses, chins, eyebrows and hairstyles, clear readable silhouettes.
+- Soft rounded shapes, detailed skin, fur, metal and leaf materials, warm key light from the upper left, gentle rim light.
+- Rich, saturated colors with a light 1930s noir-town flavor in the clothes.
+- All characters are original and adult, each with a clearly different face, age, body type and mood. No weapons.
+- IMPORTANT: this is a true 3D computer-generated render of sculpted 3D models, like a frame from a 3D animated film: volumetric light, soft shadows, ambient occlusion, subsurface scattering in the skin, glossy 3D eyes with reflections, individually groomed hair and fur, shallow depth of field.
+- Absolutely NOT a 2D drawing: no outlines, no ink lines, no hatching, no painted or comic look, no paper texture.
+- Faces are invented and do not resemble any real person or existing film character.
+
+CHARACTERS, left to right
+Row 1:
+1. Racing driver in a retro red helmet with the visor up, soot on his cheeks, triumphant grin
+2. Ballerina with a sleek blonde bun and a white feather hair ornament, delicate smile
+3. Plump penguin in a long red knitted scarf, offended look
+4. Robot with a head made from an old wooden table radio, dials for eyes and a fabric speaker for a mouth, chatty look
+5. Pale gaunt man with sunken cheeks, dark circles under his eyes and a high black collar, gloomy look
+Row 2:
+6. Red chili pepper character with thick black eyebrows and a green stem like a cap, hot-tempered angry face
+7. Woman with a wild mass of black curls, star-shaped earrings and a violet velvet shawl, hypnotic wide eyes
+8. Young South Asian man with glossy wavy hair, a neat mustache and a teal bomber jacket, cheeky smile
+9. Hedgehog in a tiny checked shirt and suspenders, shy curious smile
+10. Matte black egg-headed robot with one single round red eye, minimalist, cool and unreadable
+Row 3:
+11. Elderly village woman with a bright floral headscarf tied under her chin and ruddy cheeks, jolly laugh with few teeth
+12. Plump Black man with a round full beard and an orange apron, flour on his nose, delighted smile
+13. Golden onion character with a tuft of green shoots, big teary eyes, trembling lip
+14. Black woman with long thin braids decorated with gold rings and a white blazer, confident look
+15. Black raven with a white starched collar and a small silver medallion, piercing sideways look
+Row 4:
+16. Very old bald man with enormous ears, tiny eyes, a striped nightcap and pyjamas, falling asleep
+17. Chrome toaster robot with two slices of toast sticking out of its head, happy startled face
+18. Plus-size young adult woman with a short blue bob, round glasses and yellow overalls, shy smile
+19. Man with a long grey-streaked ponytail, a scar through his eyebrow, a gold earring and a striped shirt, roguish smile
+20. Dandelion character with a round white fluffy seed head as hair, thin stem neck, some seeds flying off, dizzy airy smile
+Row 5:
+21. Southeast Asian grandmother with short permed grey hair, a green sun visor and a pink track jacket, competitive smirk
+22. Moose with broad antlers that fit inside the tile and a mustard bow tie, dopey friendly look
+23. Young adult man with curly ginger hair, thick black glasses, dental braces and an argyle sweater vest, nervous grin
+24. Brass robot whose head is a round mantel clock with two hands as a mustache and plain tick marks without numerals, punctual strict look
+25. Woman with perfectly curled honey-blonde hair, a mint polka-dot dress and an unnervingly wide forced smile
