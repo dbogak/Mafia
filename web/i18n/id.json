@@ -1,0 +1,26 @@
+{
+  "name": "Bahasa Indonesia",
+  "dir": "ltr",
+  "title": "Mafia",
+  "launcher": {
+    "chooseLanguage": "Pilih bahasa",
+    "play": "Main",
+    "openAgain": "Buka lagi",
+    "checking": "Memeriksa pembaruan…",
+    "upToDate": "Versi Anda sudah terbaru, {version}",
+    "updateAvailable": "Versi baru {version} tersedia",
+    "download": "Unduh",
+    "checkFailed": "Gagal memeriksa pembaruan",
+    "retry": "Coba lagi",
+    "running": "Permainan terbuka di browser. Jangan tutup jendela ini selama bermain.",
+    "browserFailed": "Browser tidak terbuka. Masukkan alamat ini sendiri: {url}",
+    "startFailed": "Permainan gagal dimulai. Buka ulang aplikasi.",
+    "minimize": "Kecilkan",
+    "close": "Tutup"
+  },
+  "splash": {
+    "asleep": "Kota mulai tertidur…",
+    "awake": "Mafia terbangun",
+    "skip": "Klik untuk melewati"
+  }
+}

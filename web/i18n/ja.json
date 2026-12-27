@@ -1,0 +1,26 @@
+{
+  "name": "日本語",
+  "dir": "ltr",
+  "title": "マフィア",
+  "launcher": {
+    "chooseLanguage": "言語を選択",
+    "play": "プレイ",
+    "openAgain": "もう一度開く",
+    "checking": "アップデートを確認中…",
+    "upToDate": "最新バージョンです：{version}",
+    "updateAvailable": "新しいバージョン {version} があります",
+    "download": "ダウンロード",
+    "checkFailed": "アップデートを確認できませんでした",
+    "retry": "再試行",
+    "running": "ゲームをブラウザで開きました。プレイ中はこのウィンドウを閉じないでください。",
+    "browserFailed": "ブラウザが開きませんでした。このアドレスを入力してください：{url}",
+    "startFailed": "ゲームを開始できませんでした。アプリを再起動してください。",
+    "minimize": "最小化",
+    "close": "閉じる"
+  },
+  "splash": {
+    "asleep": "街が眠りにつく…",
+    "awake": "マフィアが目を覚ます",
+    "skip": "クリックでスキップ"
+  }
+}

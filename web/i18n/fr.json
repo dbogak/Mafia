@@ -1,0 +1,26 @@
+{
+  "name": "Français",
+  "dir": "ltr",
+  "title": "Mafia",
+  "launcher": {
+    "chooseLanguage": "Choisissez votre langue",
+    "play": "Jouer",
+    "openAgain": "Rouvrir",
+    "checking": "Recherche de mises à jour…",
+    "upToDate": "Vous avez la dernière version, {version}",
+    "updateAvailable": "La version {version} est disponible",
+    "download": "Télécharger",
+    "checkFailed": "Impossible de vérifier les mises à jour",
+    "retry": "Réessayer",
+    "running": "Le jeu est ouvert dans votre navigateur. Gardez cette fenêtre ouverte pendant la partie.",
+    "browserFailed": "Le navigateur ne s’est pas ouvert. Saisissez cette adresse : {url}",
+    "startFailed": "Le jeu n’a pas pu démarrer. Relancez l’application.",
+    "minimize": "Réduire",
+    "close": "Fermer"
+  },
+  "splash": {
+    "asleep": "La ville s’endort…",
+    "awake": "La mafia se réveille",
+    "skip": "Cliquez pour passer"
+  }
+}

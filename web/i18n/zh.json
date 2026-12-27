@@ -1,0 +1,26 @@
+{
+  "name": "中文",
+  "dir": "ltr",
+  "title": "黑手党",
+  "launcher": {
+    "chooseLanguage": "选择语言",
+    "play": "开始游戏",
+    "openAgain": "再次打开",
+    "checking": "正在检查更新…",
+    "upToDate": "已是最新版本 {version}",
+    "updateAvailable": "发现新版本 {version}",
+    "download": "下载",
+    "checkFailed": "无法检查更新",
+    "retry": "重试",
+    "running": "游戏已在浏览器中打开。游戏过程中请不要关闭此窗口。",
+    "browserFailed": "浏览器未能打开，请手动输入地址：{url}",
+    "startFailed": "无法启动游戏，请重新启动应用。",
+    "minimize": "最小化",
+    "close": "关闭"
+  },
+  "splash": {
+    "asleep": "天黑请闭眼……",
+    "awake": "黑手党请睁眼",
+    "skip": "点击跳过"
+  }
+}
