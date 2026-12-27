@@ -1,0 +1,122 @@
+<Application x:Class="Mafia.Launcher.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Application.Resources>
+    <LinearGradientBrush x:Key="Gold" StartPoint="0,0" EndPoint="1,1">
+      <GradientStop Color="#F6DC9B" Offset="0" />
+      <GradientStop Color="#C8963E" Offset="0.45" />
+      <GradientStop Color="#F3D48A" Offset="0.7" />
+      <GradientStop Color="#A87528" Offset="1" />
+    </LinearGradientBrush>
+    <SolidColorBrush x:Key="GoldLine" Color="#8A6A35" />
+    <SolidColorBrush x:Key="Cream" Color="#F4E7CB" />
+    <SolidColorBrush x:Key="Muted" Color="#C9B08E" />
+    <SolidColorBrush x:Key="Ink" Color="#1A0A0C" />
+    <FontFamily x:Key="Display">Constantia, Georgia, Yu Mincho, Batang, SimSun</FontFamily>
+    <FontFamily x:Key="Text">Segoe UI, Malgun Gothic, Yu Gothic UI, Microsoft YaHei UI</FontFamily>
+
+    <Style x:Key="Focus">
+      <Setter Property="Control.Template">
+        <Setter.Value>
+          <ControlTemplate>
+            <Rectangle Margin="-4" Stroke="#F6DC9B" StrokeThickness="1.5" StrokeDashArray="3 2" />
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+
+    <Style x:Key="WindowButton" TargetType="Button">
+      <Setter Property="Width" Value="44" />
+      <Setter Property="Height" Value="34" />
+      <Setter Property="Foreground" Value="{StaticResource Muted}" />
+      <Setter Property="FocusVisualStyle" Value="{StaticResource Focus}" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Border x:Name="Area" Background="Transparent">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter TargetName="Area" Property="Background" Value="#33F3D48A" />
+              </Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+
+    <Style x:Key="PlayButton" TargetType="Button">
+      <Setter Property="Height" Value="56" />
+      <Setter Property="Foreground" Value="{StaticResource Ink}" />
+      <Setter Property="FontFamily" Value="{StaticResource Display}" />
+      <Setter Property="FontSize" Value="23" />
+      <Setter Property="FontWeight" Value="Bold" />
+      <Setter Property="Cursor" Value="Hand" />
+      <Setter Property="FocusVisualStyle" Value="{StaticResource Focus}" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <Grid>
+              <Rectangle x:Name="Body" Fill="{StaticResource Gold}" />
+              <Rectangle x:Name="Shine" Fill="#FFF6DC" Opacity="0" />
+              <Rectangle Margin="4" Stroke="#6B4716" StrokeThickness="1" />
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Grid>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter TargetName="Shine" Property="Opacity" Value="0.28" />
+              </Trigger>
+              <Trigger Property="IsPressed" Value="True">
+                <Setter TargetName="Shine" Property="Fill" Value="#3A1A08" />
+              </Trigger>
+              <Trigger Property="IsEnabled" Value="False">
+                <Setter TargetName="Body" Property="Opacity" Value="0.55" />
+              </Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+
+    <Style x:Key="LinkButton" TargetType="Button">
+      <Setter Property="Foreground" Value="#F6DC9B" />
+      <Setter Property="Cursor" Value="Hand" />
+      <Setter Property="FocusVisualStyle" Value="{StaticResource Focus}" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="Button">
+            <TextBlock Text="{TemplateBinding Content}" TextDecorations="Underline" />
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+
+    <Style x:Key="LanguageItem" TargetType="ListBoxItem">
+      <Setter Property="Height" Value="42" />
+      <Setter Property="Margin" Value="4" />
+      <Setter Property="Foreground" Value="{StaticResource Cream}" />
+      <Setter Property="Cursor" Value="Hand" />
+      <Setter Property="FocusVisualStyle" Value="{StaticResource Focus}" />
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="ListBoxItem">
+            <Border x:Name="Frame" Background="#40000000" BorderBrush="{StaticResource GoldLine}" BorderThickness="1">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True">
+                <Setter TargetName="Frame" Property="Background" Value="#26F3D48A" />
+              </Trigger>
+              <Trigger Property="IsSelected" Value="True">
+                <Setter TargetName="Frame" Property="Background" Value="#7A1420" />
+                <Setter TargetName="Frame" Property="BorderBrush" Value="#F6DC9B" />
+                <Setter TargetName="Frame" Property="BorderThickness" Value="2" />
+              </Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+  </Application.Resources>
+</Application>
